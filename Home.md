@@ -6,5 +6,5 @@ Track2Run is the most recent software product developed in this field which is i
 
 ## Contents:
 
-1. Customer Management
-
+Customer Management
+***
